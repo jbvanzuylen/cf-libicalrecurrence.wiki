@@ -2,6 +2,7 @@
 
 * [libicalrecurrenceNew](#libicalrecurrencenew)
 * [libicalrecurrenceHasNext](#libicalrecurrencehasnext)
+* [libicalrecurrenceNext] (#libicalrecurrencenext)
 
 ## libicalrecurrenceNew
 
@@ -29,3 +30,15 @@ Checks whether there are more dates in a recurrence set
 **Returns:**
 
 `true` if more dates to be queried in the recurrence set, `false` otherwise
+
+## libicalrecurrenceNext
+
+Retrieves the next date in a recurrence set
+
+**Parameters:**
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object for which the next date is to be queried
+
+**Returns:**
+
+The next date in the recurrence set
