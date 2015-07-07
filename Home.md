@@ -6,6 +6,7 @@
 * [libicalrecurrenceAdvanceTo] (#libicalrecurrenceadvanceto)
 * [libicalrecurrenceIsInfinite] (#libicalrecurrenceisinfinite)
 * [libicalrecurrenceLast] (#libicalrecurrencelast)
+* [libicalrecurrenceReset] (#libicalrecurrencereset)
 
 ## libicalrecurrenceNew
 
@@ -65,7 +66,7 @@ Indicates whether a recurrence set is infinite
 
 **Returns:**
 
-`true` if this recurrence is infinite, `false` otherwise
+`true` if the recurrence set is infinite, `false` otherwise
 
 ## libicalrecurrenceLast
 
@@ -76,3 +77,9 @@ Retrieves the last date in a recurrence set
 **Returns:**
 
 The last date in the recurrence set
+
+## libicalrecurrenceReset
+
+Resets the recurrence set at its first occurrence date
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object to be reset
