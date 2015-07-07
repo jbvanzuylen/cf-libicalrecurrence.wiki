@@ -1,6 +1,7 @@
 # Functions
 
 * [libicalrecurrenceNew](#libicalrecurrencenew)
+* [libicalrecurrenceHasNext](#libicalrecurrencehasnext)
 
 ## libicalrecurrenceNew
 
@@ -16,3 +17,15 @@ Creates a
 **Returns:**
 
 A libicalrecurrence object to evaluate the recurrence set
+
+## libicalrecurrenceHasNext
+
+Checks whether there are more dates in a recurrence set
+
+**Parameters:**
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object to be checked for more dates
+
+**Returns:**
+
+`true` if more dates to be queried in the recurrence set, `false` otherwise
