@@ -3,6 +3,7 @@
 * [libicalrecurrenceNew](#libicalrecurrencenew)
 * [libicalrecurrenceHasNext](#libicalrecurrencehasnext)
 * [libicalrecurrenceNext] (#libicalrecurrencenext)
+* [libicalrecurrenceAdvanceTo] (#libicalrecurrenceadvanceto)
 * [libicalrecurrenceLast] (#libicalrecurrencelast)
 
 ## libicalrecurrenceNew
@@ -43,6 +44,15 @@ Retrieves the next date in a recurrence set
 **Returns:**
 
 The next date in the recurrence set
+
+## libicalrecurrenceAdvanceTo
+
+Skips all dates in a recurrence set before the given date
+
+**Parameters:**
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object for which the next date is to be queried
+* newDate (date) - The date to which this recurrence is to be moved forward
 
 ## libicalrecurrenceLast
 
