@@ -4,6 +4,7 @@
 * [libicalrecurrenceHasNext](#libicalrecurrencehasnext)
 * [libicalrecurrenceNext] (#libicalrecurrencenext)
 * [libicalrecurrenceAdvanceTo] (#libicalrecurrenceadvanceto)
+* [libicalrecurrenceIsInfinite] (#libicalrecurrenceisinfinite)
 * [libicalrecurrenceLast] (#libicalrecurrencelast)
 
 ## libicalrecurrenceNew
@@ -53,6 +54,18 @@ Skips all dates in a recurrence set before the given date
 
 * recurrence (libicalrecurrence object) - The libicalrecurrence object for which the next date is to be queried
 * newDate (date) - The date to which this recurrence is to be moved forward
+
+## libicalrecurrenceIsInfinite
+
+Indicates whether a recurrence set is infinite
+
+**Parameters:**
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object to be checked
+
+**Returns:**
+
+`true` if this recurrence is infinite, `false` otherwise
 
 ## libicalrecurrenceLast
 
