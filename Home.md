@@ -3,6 +3,7 @@
 * [libicalrecurrenceNew](#libicalrecurrencenew)
 * [libicalrecurrenceHasNext](#libicalrecurrencehasnext)
 * [libicalrecurrenceNext] (#libicalrecurrencenext)
+* [libicalrecurrenceLast] (#libicalrecurrencelast)
 
 ## libicalrecurrenceNew
 
@@ -42,3 +43,13 @@ Retrieves the next date in a recurrence set
 **Returns:**
 
 The next date in the recurrence set
+
+## libicalrecurrenceLast
+
+Retrieves the last date in a recurrence set
+
+* recurrence (libicalrecurrence object) - The libicalrecurrence object for which the last date is to be queried
+
+**Returns:**
+
+The last date in the recurrence set
